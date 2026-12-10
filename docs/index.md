@@ -3,8 +3,8 @@
 layout: home
 
 hero:
-  name: '老男孩'
-  # text: '我曾是少年'
+  name: 老男孩
+  text: 我曾是少年
   tagline: 转眼过去多年时间，多少离合悲欢。曾经志在四方少年，羡慕南飞的雁。
   actions:
     - theme: brand
@@ -14,7 +14,7 @@ hero:
       text: 那些人
       link: /those-people/friend/yong
   image:
-    src: /logo.png
+    src: /typeofNaN.svg
     alt: typeofNaN
 
 features:
@@ -30,4 +30,7 @@ features:
   - icon: 🎨
     title: 生活的意义，从来都是不被定义
     details: 做砸的，都没后悔；没做的，一直遗憾。
+  - icon: 💌
+    title: 我们生来热烈而自由
+    details: 希望你借此想起曾经的你，本身的你，更好的你。
 ---

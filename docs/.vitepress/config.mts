@@ -10,9 +10,10 @@ export default defineConfig({
   title: '老男孩',
   description: 'A VitePress Site',
   lang: 'zh-CN',
-  head: [['link', { rel: 'icon', href: `${BASE_URL}favicon.ico`, type: 'image/x-icon' }]],
+  head: [['link', { rel: 'icon', href: `${BASE_URL}typeofNaN.svg`, type: 'image/x-icon' }]],
   lastUpdated: true,
   themeConfig: {
+    logo: '/typeofNaN.svg',
     // https://vitepress.dev/reference/default-theme-config
     search: {
       provider: 'local',
